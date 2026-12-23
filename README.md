@@ -1,6 +1,8 @@
 ## MDS-Onto · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#mds-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mds/) · [Publisher resource](https://mdsonto-portal.com/ontologies/MDS-ONTO)
+[Explore MDS-Onto in WebVOWL](https://webvowl.thompsonaxiomata.com/#mds-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#mds-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mds/) · [Publisher resource](https://mdsonto-portal.com/ontologies/MDS-ONTO)
+
+0.3.1.77 · SDLE Research Center. Complete publisher Turtle file. This release uses the w3id.org namespace. [Publisher source](https://cwrusdle.bitbucket.io/files/MDS_Onto.ttl)
 
 Describes materials data across six modules including manufacture, characterization and exposure. The publisher reports mappings to CCO or other BFO-compliant ontologies.
 
