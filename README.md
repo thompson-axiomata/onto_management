@@ -1,3 +1,21 @@
+## MDS-Onto · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#mds-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mds/) · [Publisher resource](https://mdsonto-portal.com/ontologies/MDS-ONTO)
+
+Describes materials data across six modules including manufacture, characterization and exposure. The publisher reports mappings to CCO or other BFO-compliant ontologies.
+
+```mermaid
+flowchart LR
+    A["Material sample"] -->|"undergoes"| B["Exposure test"]
+    B -->|"produces"| C["Test record"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [cwru-sdle/onto_management](https://github.com/cwru-sdle/onto_management) at [`b2a5ba427d`](https://github.com/cwru-sdle/onto_management/commit/b2a5ba427db833e1f7a1ca2567463bed33f25449). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # MDS-Onto Ontology Management Pipeline
 
 Welcome to the **MDS-Onto** (Materials Data Science Ontology) management repository, developed by the **SDLE Research Center** at Case Western Reserve University.
