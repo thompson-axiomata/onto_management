@@ -6,6 +6,8 @@ To keep MDS-Onto modular, human-readable, and logically consistent, this reposit
 
 ---
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## 🚀 Where to Start (First-Time Setup)
 
 ### 1. Prerequisites
