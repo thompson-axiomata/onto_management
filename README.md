@@ -4,6 +4,16 @@
 
 0.3.1.77 · SDLE Research Center. Complete publisher Turtle file. This release uses the w3id.org namespace. [Publisher source](https://cwrusdle.bitbucket.io/files/MDS_Onto.ttl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/onto_management/"><img src="https://raw.githubusercontent.com/thompson-axiomata/onto_management/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of MDS-Onto, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/onto_management/) · 2,774 classes, 527 properties |
+| **Persistent IRI** | <https://w3id.org/mds> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/mds> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/mds/> |
+| **License** | [CC BY-SA 4.0](https://cwrusdle.bitbucket.io/files/MDS_Onto.ttl) |
+
 Describes materials data across six modules including manufacture, characterization and exposure. The publisher reports mappings to CCO or other BFO-compliant ontologies.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [cwru-sdle/onto_management](https://github.com/cwru-sdle/onto_management) at [`b2a5ba427d`](https://github.com/cwru-sdle/onto_management/commit/b2a5ba427db833e1f7a1ca2567463bed33f25449). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/onto_management/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=onto_management">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=onto_management">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=onto_management">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=onto_management">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=onto_management">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=onto_management">Book a call</a></p>
 
 ---
 
