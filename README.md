@@ -1,8 +1,12 @@
-## MDS-Onto · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> MDS-Onto · Independent study guide
 
 [Explore MDS-Onto in WebVOWL](https://webvowl.thompsonaxiomata.com/#mds-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#mds-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mds/) · [Publisher resource](https://mdsonto-portal.com/ontologies/MDS-ONTO)
 
 0.3.1.77 · SDLE Research Center. Complete publisher Turtle file. This release uses the w3id.org namespace. [Publisher source](https://cwrusdle.bitbucket.io/files/MDS_Onto.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="MDS-Onto architecture: top level, materials data science"></a>
+
+**[About this map](axiomata/README.md)**
 
 <p align="center"><a href="https://thompson-axiomata.github.io/onto_management/"><img src="https://raw.githubusercontent.com/thompson-axiomata/onto_management/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of MDS-Onto, 32 of its best-connected classes"></a></p>
 
