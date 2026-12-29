@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [cwru-sdle/onto_management](https://github.com/cwru-sdle/onto_management) at [`b2a5ba427d`](https://github.com/cwru-sdle/onto_management/commit/b2a5ba427db833e1f7a1ca2567463bed33f25449). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [cwru-sdle/onto_management](https://github.com/cwru-sdle/onto_management) at [`b2a5ba427d`](https://github.com/cwru-sdle/onto_management/commit/b2a5ba427db833e1f7a1ca2567463bed33f25449). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
